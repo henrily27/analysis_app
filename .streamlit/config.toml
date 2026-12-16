@@ -1,0 +1,18 @@
+[theme]
+# 1. Use a light palette with visible borders and rounded Streamlit components.
+base = "light"
+primaryColor = "#D97706"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FFF7ED"
+textColor = "#1F2937"
+borderColor = "#E7D5C0"
+dataframeBorderColor = "#E7D5C0"
+dataframeHeaderBackgroundColor = "#FFF7ED"
+baseRadius = "large"
+buttonRadius = "large"
+showWidgetBorder = true
+
+[theme.sidebar]
+# 2. Give the filter panel a subtle tinted background and rounded components.
+backgroundColor = "#FFFBF5"
+baseRadius = "large"

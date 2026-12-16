@@ -99,7 +99,7 @@ if run_scrape:
                 f"~{remaining} seconds."
             )
 
-            year_df = player_scores(
+            year_df = load_player_scores(
                 start_year=year,
                 end_year=year,
                 position=position_arg,

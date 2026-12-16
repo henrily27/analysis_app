@@ -58,6 +58,8 @@ $$\text{Score} = 1.5(\text{PTS}) + 2(\text{AST}) + z(\text{TS\%}) - 3(\text{TOV}
    ```
    *(Ensure any additional scraping dependencies used inside `basketball_analysis/basketball_functions.py`, such as `beautifulsoup4`, `requests`, or `lxml`, are also installed.)*
 
+Follow the tutorial at [richhuang000.github.io](https://richhuang000.github.io/final_project/tutorial.html) to install the basketball_analysis package.
+
 ## Usage
 
 1. **Start the Streamlit server:**

@@ -174,3 +174,13 @@ if run_scrape:
             use_container_width=True,
             hide_index=True,
         )
+
+st.divider()
+st.html(
+    """
+    <div style="text-align: center; color: gray; font-size: 0.85em; padding: 10px 0;">
+        Built by <strong>Rich Huang & Henri Ly</strong> | Data provided by 
+        <a href="https://basketball-reference.com" target="_blank" style="color: inherit; text-decoration: underline;">Basketball-Reference.com</a> | © 2026
+    </div>
+    """
+)
